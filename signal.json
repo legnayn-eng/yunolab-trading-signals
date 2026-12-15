@@ -3,8 +3,8 @@
   "symbol": "XAUUSD",
   "box_high": 0,
   "box_low": 0,
-  "session_tp_usd": 0,
+  "session_tp_usd": 130,
   "session_sl_usd": 0,
-  "note": "Initial default TRENDS mode",
-  "updated_at": "2026-12-15T19:05:00+09:00"
+  "note": "Default TRENDS mode with $130 session profit target lock",
+  "updated_at": "2026-12-15T19:30:00+09:00"
 }
