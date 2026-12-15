@@ -1,10 +1,10 @@
 {
-  "mode": "TRENDS",
+  "mode": "BOX",
   "symbol": "XAUUSD",
-  "box_high": 0,
-  "box_low": 0,
+  "box_high": 3730.0,
+  "box_low": 3677.0,
   "session_tp_usd": 130,
   "session_sl_usd": 0,
-  "note": "Default TRENDS mode with $130 session profit target lock",
-  "updated_at": "2026-12-15T19:30:00+09:00"
+  "note": "BOX mode (3677-3730 range after Williams remarks, ADX ~15)",
+  "updated_at": "2026-12-16T04:02:00+09:00"
 }
