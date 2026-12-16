@@ -1,10 +1,10 @@
 {
-  "mode": "BOX",
+  "mode": "TRENDS",
   "symbol": "XAUUSD",
   "box_high": 3730.0,
   "box_low": 3677.0,
   "session_tp_usd": 0,
   "session_sl_usd": 0,
-  "note": "BOX mode (3677-3730 range, no session TP cap)",
-  "updated_at": "2026-12-16T05:32:00+09:00"
+  "note": "Switched to TRENDS after 3677 box breakdown (15m/1h bearish, ADX rising ~19; waits for ADX>=22 & 10/60 cross)",
+  "updated_at": "2026-12-16T11:34:00+09:00"
 }
