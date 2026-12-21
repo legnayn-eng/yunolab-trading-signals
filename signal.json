@@ -9,5 +9,8 @@
   "manual_fixed_sltp": true,
   "manual_sl_dist": 1.0,
   "manual_tp_dist": 1.0,
-  "updated_at": "2026-12-21T12:47:24+09:00"
+  "use_session_filter": true,
+  "session_start_kst": 14,
+  "session_end_kst": 1,
+  "updated_at": "2026-12-21T15:01:06+09:00"
 }
