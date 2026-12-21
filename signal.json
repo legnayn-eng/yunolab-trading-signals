@@ -6,11 +6,11 @@
   "session_tp_usd": 0,
   "session_sl_usd": 0,
   "note": "Resumed TRENDS at 19:10 KST: GC=F broke down to 3686.60 with 15m ADX 26.50 and 1h ADX 25.95 (-DI dominant, EMA10 < SMA60)",
-  "manual_fixed_sltp": true,
+  "manual_fixed_sltp": false,
   "manual_sl_dist": 1.0,
   "manual_tp_dist": 1.0,
   "use_session_filter": true,
   "session_start_kst": 14,
   "session_end_kst": 1,
-  "updated_at": "2026-12-21T15:01:06+09:00"
+  "updated_at": "2026-12-21T16:37:50+09:00"
 }
