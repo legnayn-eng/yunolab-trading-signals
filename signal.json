@@ -1,5 +1,5 @@
 {
-  "mode": "TRENDS",
+  "mode": "PAUSE",
   "symbol": "XAUUSD",
   "box_high": 3730.0,
   "box_low": 3677.0,
@@ -12,5 +12,5 @@
   "use_session_filter": true,
   "session_start_kst": 14,
   "session_end_kst": 1,
-  "updated_at": "2026-12-21T16:37:50+09:00"
+  "updated_at": "2026-12-22T21:00:20+09:00"
 }
